@@ -11,21 +11,14 @@
   "description": "<p>A collection of articles about classical mechanics, relational mechanics, special relativity and general relativity.</p>\n<p>https://aphysica.github.io/</p>\n<p>Alejandro A. Torassa</p>\n<p>Antonio A. Blatter</p>\n<p>Agust&iacute;n A. Tobla</p>\n<p>Alfonso A. Blato</p>\n<p>doi:10/rwb8</p>\n<p>&nbsp;</p>",
   "access_right": "open",
   "license": "cc-by-4.0",
-  "languages": [
-    {
-      "id": "eng"
-    },
-    {
-      "id": "spa"
-    }
-  ],
-  "subjects": [
-    {"subject": "Physics"},
-    {"subject": "Classical Mechanics"},
-    {"subject": "Relational Mechanics"},
-    {"subject": "Special Relativity"},
-    {"subject": "General Relativity"},
-    {"subject": "Theoretical Physics"}
+  "language": "eng",
+  "keywords": [
+    "Physics",
+    "Classical Mechanics",
+    "Relational Mechanics",
+    "Special Relativity",
+    "General Relativity",
+    "Theoretical Physics"
   ],
   "related_identifiers": [
     {
@@ -36,4 +29,3 @@
     }
   ]
 }
-
